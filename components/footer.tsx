@@ -13,7 +13,7 @@ export default function Footer() {
     >
       <div className="flex flex-col md:flex-row justify-between gap-4">
         <span>
-          © {new Date().getFullYear()} TPA Paola · Transporte y logística
+          © {new Date().getFullYear()} Fletes San José · Transporte y logística
         </span>
 
         <span className="text-slate-500">

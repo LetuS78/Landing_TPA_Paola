@@ -41,7 +41,7 @@ export default function FinalSlider() {
 
               {s.cta && (
                 <a
-                  href="https://wa.me/5490000000000"
+                  href="https://wa.me/5491150967819"
                   className="mt-6 inline-block bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl font-semibold"
                 >
                   Cotizá por WhatsApp
